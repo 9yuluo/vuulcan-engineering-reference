@@ -1,0 +1,5 @@
+mechanical_class_kn,iec_60120_socket,ansi_c29_2_ref,locking_clip_std,typical_iron_grade,coating_std
+40-70 kN,11 / 16A / 16B,52-3 / 52-1,IEC 60372 W/R-clip,Malleable / Ductile Iron,Hot-dip galvanized (ISO 1461 / IEC 60383)
+100-120 kN,16A / 16B,52-5 / 52-8,IEC 60372 W/R-clip,Ductile / Malleable Iron,Hot-dip galvanized (ISO 1461 / IEC 60383)
+160 kN,20 (or 16B per drawing),52-8 / 52-11,IEC 60372 W/R-clip,Ductile Iron (QT450/500),Hot-dip galvanized (ISO 1461 / IEC 60383)
+210-300 kN,20 / 24,52-11+,IEC 60372 W/R-clip,Ductile Iron (per drawing),Hot-dip galvanized (ISO 1461 / IEC 60383)

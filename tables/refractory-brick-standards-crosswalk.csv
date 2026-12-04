@@ -1,0 +1,5 @@
+brick_family,china_gbt,cis_gost_ref,astm_jis_ref,typical_density_g_cm3,std_230_weight_kg,mortar_pct_wt,supply_basis
+Fireclay_SK32_to_SK36,GB/T 2988 N-2b / N-1 / RN-42,GOST 390 / 8691 ShB-5 / ShB-8 / ShB-29 / PN-30,ASTM C27 Med/High/Super; JIS SK32-SK36,2.05-2.20,3.5-3.8,5-7%,In-house Zichuan Lingzi kiln (Zibo)
+High_Alumina_55_65_75,GB/T 2988 LZ-55 / LZ-65 / LZ-75,GOST 24704 MLS-62 / MKRV-62 / MKRV-72,ASTM C27 50-80% Al2O3; JIS SK37-SK38,2.35-2.65,4.0-4.5,5-7%,In-house Zichuan Lingzi kiln (Zibo)
+Acid_Resistant_Brick_Tile,GB/T 8488 ZP / ZM,GOST 474 Acid-Proof,ASTM C279 Type I/II/III; EN 99,2.30-2.40,3.9 (230x113x65),15-20%,In-house kiln + audited Zibo partner mortar
+Insulating_Firebrick_IFB,GB/T 3995 JM23 / JM26 / JM28,GOST 5040 ShL-0.4 to ShL-1.3,ASTM C155 Group 23 / 26 / 28,0.60-0.85,1.0-1.5,5-7%,Audited Zibo partner (consolidated)

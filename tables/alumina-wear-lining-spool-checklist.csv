@@ -1,0 +1,6 @@
+lining_material,ref_bulk_density_g_cm3,typical_thickness_mm,temp_limit_c,fixing_method,primary_duty
+Alumina_92_Tile_Tube,>=3.60,6-25,<=150 (epoxy) / >150 (stud/interlock),Epoxy adhesive / weld stud / interlocking ring,Boiler fly ash / coal pipes / slurry bends / chutes
+Alumina_95_Tile_Tube,>=3.65,6-25,<=150 (epoxy) / >150 (stud/interlock),Epoxy adhesive / weld stud / interlocking ring,Severe fine-particle high-velocity abrasion
+Rubber_Ceramic_3in1_Panel,92% alumina + wear rubber + Q235 steel,25-65 total,<=80-100 continuous,Rear stud bolts / countersunk bolts,Transfer chutes / ore hoppers / impact drop zones
+Fused_Cast_Basalt_Pipe,~2.90,20-30,<=350 (mortar-lined),Cement / hydraulic mortar in steel shell,Straight ash and slag pipelines
+Corundum_Wear_Castable_Spool,~2.85,20-35,Per castable spec,Cast/vibrated in anchored steel shell,Mixed-duty ash bends and irregular reducers
