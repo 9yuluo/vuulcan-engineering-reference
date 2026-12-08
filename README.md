@@ -19,7 +19,7 @@ Open, structured engineering crosswalks, RFQ pre-check lists, and offline Excel 
   - [High-Alumina & Fireclay Bricks (GB/T · GOST · ASTM · JIS)](https://www.vuulcanrefractories.com/products/high-alumina-brick/)
   - [Acid-Resistant Bricks & Quarry Tiles (GB/T 8488 · ASTM C279)](https://www.vuulcanrefractories.com/products/acid-resistant-bricks/)
   - [Refractory Bricks Hub & RFQ Checklist](https://www.vuulcanrefractories.com/refractory-bricks/)
-  - Domestic China site (中文): [沃肯耐材 vuulcan.com](https://www.vuulcan.com/)
+  - Domestic China site (中文): [沃尔肯耐材 vuulcan.com](https://www.vuulcan.com/)
 
 ---
 
